@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DynamicExcelBuilder</AssemblyName>
+    <RootNamespace>DynamicExcelBuilder.Desktop</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Dynamic Excel Builder</Authors>
+    <Product>Dynamic Excel Builder</Product>
+    <Copyright>Copyright © 2026</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="app\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
